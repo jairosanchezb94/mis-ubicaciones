@@ -229,6 +229,32 @@ partes = [
         mapa de Esri, cuya atribución aparece sobre el propio mapa.
       </p>
 
+      <h2>Zonas de aparcamiento</h2>
+      <p>
+        Para reconocer la zona regulada donde está el aparcamiento, la app lleva dentro datos abiertos,
+        simplificados, de dos ayuntamientos. La búsqueda se hace en el móvil: el punto no se envía a
+        nadie.
+      </p>
+      <ul>
+        <li>
+          Madrid: «Bandas de Aparcamiento» del Servicio de Estacionamiento Regulado (SER),
+          <a href="https://geoportal.madrid.es/">Geoportal del Ayuntamiento de Madrid</a>. Fuente:
+          Ayuntamiento de Madrid.
+        </li>
+        <li>
+          València: «Aparcamientos ORA»,
+          <a href="https://geoportal.valencia.es/">Geoportal de l'Ajuntament de València</a>, con
+          licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es">CC BY 4.0</a>.
+          Fuente: Ajuntament de València.
+        </li>
+      </ul>
+      <p>
+        Los tiempos máximos de cada zona son los que publican
+        <a href="https://www.madrid.es/">madrid.es</a> y
+        <a href="https://ora-valencia.es/horarios-y-tarifas/">ora-valencia.es</a>. La señal de la
+        calle manda sobre lo que diga la app.
+      </p>
+
       <nav class="pie" aria-label="Más información">
         <a href="../">Ayuda y contacto</a>
         <a href="../privacidad/">Política de privacidad</a>
